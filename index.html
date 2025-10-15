@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jumia - Expand Your Horizons</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #FF7D00 0%, #FFA500 100%);
+        }
+        .impact-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .nav-link:hover {
+            color: #FF7D00;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-24 items-center">
+                <div class="flex items-center">
+                    <a href="#" class="flex-shrink-0">
+                        <img class="h-12" src="ok.jpg" alt="Jumia Logo" style="border-radius: 20px;">
+                    </a>
+                    <br><br>
+                    <h1 style="padding-left: 20px; font-size: larger; font-weight: 100;">Jumia</h1>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#" class="nav-link text-gray-700 hover:text-orange-500 px-3 py-2 text-sm font-medium">About</a>
+                    <a href="#" class="nav-link text-gray-700 hover:text-orange-500 px-3 py-2 text-sm font-medium">Business</a>
+                    <a href="#" class="nav-link text-gray-700 hover:text-orange-500 px-3 py-2 text-sm font-medium">People</a>
+                    <a href="#" class="nav-link text-gray-700 hover:text-orange-500 px-3 py-2 text-sm font-medium">Press</a>
+                    <a href="#" class="nav-link text-gray-700 hover:text-orange-500 px-3 py-2 text-sm font-medium">Impact</a>
+                </div>
+                <div class="hidden md:flex items-center space-x-4">
+                    <a href="#" class="text-gray-700 hover:text-orange-500">
+                        <i data-feather="search"></i>
+                    </a>
+                    <a href="#" class="bg-orange-500 text-white px-4 py-2 rounded-md font-medium hover:bg-orange-600 transition duration-300">Contact Us</a>
+                </div>
+                <div class="md:hidden">
+                    <button class="mobile-menu-button">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+            <div class="md:flex items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h1 class="text-4xl md:text-6xl font-bold mb-6">Expand Your Horizons</h1>
+                    <p class="text-xl mb-8">The Leading E-commerce Platform in Africa</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="bg-white text-orange-500 px-6 py-3 rounded-md font-medium hover:bg-gray-100 transition duration-300">About Jumia</a>
+                        <a href="#" class="border-2 border-white text-white px-6 py-3 rounded-md font-medium hover:bg-white hover:text-orange-500 transition duration-300">Our Business</a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 flex justify-center">
+                    <img src="https://group-live.jumia.is/images/special/homepage/3by2/empower.jpg" alt="Empower Africa" class="rounded-lg shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Digital Africa Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="md:flex items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <img src="https://group-live.jumia.is/images/special/homepage/5by4/business.png" alt="Digital Africa" class="rounded-lg shadow-xl">
+                </div>
+                <div class="md:w-1/2 md:pl-16">
+                    <h2 class="text-3xl font-bold text-gray-800 mb-6">A Digital Africa</h2>
+                    <p class="text-gray-600 mb-6">We are the leading pan-African e-commerce platform active across 9 countries in the continent. Our platform consists of a marketplace connecting thousands of sellers to millions of consumers, with integrated logistics and digital payment services.</p>
+                    <a href="#" class="inline-block bg-orange-500 text-white px-6 py-3 rounded-md font-medium hover:bg-orange-600 transition duration-300">More about business</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Empower Section -->
+    <section class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-800">Empower, connect, build</h2>
+                <p class="text-gray-600 mt-4 max-w-2xl mx-auto">At the heart of our success is a group of entrepreneurs who are passionate about Africa and its digital transformation.</p>
+            </div>
+            <div class="flex justify-center">
+                <img src="https://group-live.jumia.is/images/special/homepage/16by9/people.png" alt="Jumia People" class="rounded-lg shadow-xl w-full max-w-4xl">
+            </div>
+            <div class="text-center mt-10">
+                <a href="#" class="inline-block bg-orange-500 text-white px-6 py-3 rounded-md font-medium hover:bg-orange-600 transition duration-300">Meet Our People</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Commitment Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-800">Our Commitment</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-6 rounded-lg impact-card transition duration-300">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-4">Community Support</h3>
+                    <img src="https://group-live.jumia.is/images/special/community-support/e-commerce-in-rural-areas-of-nigeria.png" alt="Community Support" class="rounded-lg mb-4">
+                    <p class="text-gray-600 mb-4">E-Commerce in Rural Areas of Nigeria</p>
+                    <p class="text-sm text-gray-500 mb-4">October 9, 2025</p>
+                    <a href="#" class="text-orange-500 font-medium hover:text-orange-600">See more →</a>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg impact-card transition duration-300">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-4">Our Impact</h3>
+                    <img src="https://group-live.jumia.is/images/special/impact-stories/carousel/meet-chukwuebuka-a-nigerian-customer-benefiting-from-e-commerce.png" alt="Our Impact" class="rounded-lg mb-4">
+                    <p class="text-gray-600 mb-4">Meet Chukwuebuka, a Nigerian customer benefiting from e-commerce</p>
+                    <a href="#" class="text-orange-500 font-medium hover:text-orange-600">Know more →</a>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg impact-card transition duration-300">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-4">Sustainability</h3>
+                    <img src="https://group-live.jumia.is/images/special/community-support/jumia-ghana-donates-essential-items-to-teshie-childrens-home.png" alt="Sustainability" class="rounded-lg mb-4">
+                    <p class="text-gray-600 mb-4">Jumia Ghana Donates Essential Items to Teshie Children's Home</p>
+                    <p class="text-sm text-gray-500 mb-4">September 5, 2025</p>
+                    <a href="#" class="text-orange-500 font-medium hover:text-orange-600">View more →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest News -->
+    <section class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-800">Our latest news</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">Africa's E-Commerce Platform Jumia Rides Trade War Tailwind</h3>
+                    <p class="text-sm text-gray-500 mb-4">October 4, 2025 | Company News</p>
+                    <a href="#" class="text-orange-500 font-medium hover:text-orange-600">Read more →</a>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">Jumia and Spiro launch electric bike delivery in Uganda</h3>
+                    <p class="text-sm text-gray-500 mb-4">September 22, 2025 | Company News Uganda</p>
+                    <a href="#" class="text-orange-500 font-medium hover:text-orange-600">Read more →</a>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">Jumia and Watu Credit partner to make smartphones affordable</h3>
+                    <p class="text-sm text-gray-500 mb-4">September 16, 2025 | Company News Kenya</p>
+                    <a href="#" class="text-orange-500 font-medium hover:text-orange-600">Read more →</a>
+                </div>
+            </div>
+            <div class="text-center mt-10">
+                <a href="#" class="inline-block bg-orange-500 text-white px-6 py-3 rounded-md font-medium hover:bg-orange-600 transition duration-300">View All News</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-8">
+                <div class="col-span-2">
+                    <img src="http://jumia.com/_nuxt/img/j-group-white.d29b831.svg" alt="Jumia Logo" class="h-10 mb-6">
+                    <p class="text-gray-400">The Leading E-commerce Platform in Africa</p>
+                    <div class="flex space-x-4 mt-6">
+                        <a href="#" class="text-gray-400 hover:text-white"><i data-feather="facebook"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i data-feather="twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i data-feather="linkedin"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i data-feather="youtube"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">About</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">Impact Stories</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Locations</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Leadership</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Business</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">Marketplace</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Logistics</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">JumiaPay</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">People</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">Find your Dream Job</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Faces of Jumia</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Careers</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 mb-4 md:mb-0">Copyright © 2025 - Jumia. All rights reserved.</p>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white">Privacy Policy</a>
+                    <a href="#" class="text-gray-400 hover:text-white">Terms of Service</a>
+                    <a href="#" class="text-gray-400 hover:text-white">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            // Mobile menu toggle functionality
+            const mobileMenuButton = document.querySelector('.mobile-menu-button');
+            const mobileMenu = document.querySelector('.mobile-menu');
+            
+            mobileMenuButton.addEventListener('click', function() {
+                mobileMenu.classList.toggle('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
